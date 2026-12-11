@@ -14,6 +14,19 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 
+terraform {
+  required_providers {
+    aws = {
+      source  = "hashicorp/aws"
+      version = "6.75.0"
+    }
+    random = {
+      source  = "hashicorp/random"
+      version = "3.9.1"
+    }
+  }
+}
+
 provider "aws" {
   region = var.aws_region # Update with your desired region
 }
